@@ -1,0 +1,6 @@
+{
+  "name": "TJ WAVZ",
+  "description": "Professional high-fidelity mobile DAW featuring advanced multitrack recording, MIDI sequencing, and a high-performance mastering suite.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["audio_recording", "midi_support"]
+}

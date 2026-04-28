@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-zinc-900/50;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-zinc-700/80 rounded;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-zinc-600;
+  }
+
+  .bg-grid-white\/2 {
+    background-image: 
+      linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 80px 20px;
+  }
+
+  .bg-grid-zinc-700\/10 {
+    background-image: 
+      linear-gradient(to right, rgba(63, 63, 70, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(63, 63, 70, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  .fader-gradient {
+    background: linear-gradient(to bottom, #3f3f46 0%, #18181b 100%);
+  }
+
+  .piano-roll-grid {
+    background-image: 
+      linear-gradient(to right, #27272a 1px, transparent 1px),
+      linear-gradient(to bottom, #27272a 1px, transparent 1px);
+    background-size: 100px 20px;
+  }
+
+  .note-glow {
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+  }
+
+  .lcd-shadow {
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+  }
+}
+
